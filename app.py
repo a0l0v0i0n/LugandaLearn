@@ -122,17 +122,49 @@ if nav == "Home":
                         ["Flashcards", "MCQ", "Written Translation", "Fill In"],
                         key="methods"
                     )
-
-                    if methods:
-                        st.write(f"Selected methods: {', '.join(methods)}")
-
                     show_translation = st.checkbox(
                         "Show translations",
                         key="trans"
                     )
 
                     if show_translation:
-                        st.write("Translations enabled.")
+                        st.write("Translations enabled.")                    
+
+                    if methods:
+                        st.write(f"Selected methods: {', '.join(methods)}")
+                        question_count = st.slider(
+                        "Question Specifications",
+                        min_value=5,
+                        max_value=30,
+                        value=10,
+                        step=5,
+                        key="questions"
+                        )
+                        
+                        with st.container(border=True):
+                            st.subheader("Your Lesson Summary")
+                            left, right = st.columns([1,1])
+                            with left:
+                                st.write("**Learner**")
+                                st.write("Difficulty")
+                                st.write("Topic")
+                                st.write("Learning Methods")
+                                st.write("Questions")
+                                st.write("Translations")                                                                
+                            with right:
+                                st.write(st.session_state["username"])
+                                st.write(diff)
+                                st.write(topic)
+                                st.write(" ,".join(methods))
+                                st.write(question_count)
+                                st.write("Enabled" if show_translation else "Disabled")
+                        pratice_button = st.button("Start Practice!")
+                        if pratice_button:
+                            pass
+
+
+
+
 
     st.caption("--- UNDER DEVELOPMENT ---")
 
