@@ -2,7 +2,7 @@
 
 ## Overview
 
-LugandaLearn is a language learning application. Luganda is the language of the Buganda tribe of Uganda  that over 10 million individuals speak. With this application, there exists practice, grammar lessions, and adapative feedback which allows one to review their mistakes and build on crucial skills. 
+LearnLuganda is a language learning application. Luganda is the language of the Buganda tribe of Uganda  that over 10 million individuals speak. With this application, there exists practice, grammar lessions, and adapative feedback which allows one to review their mistakes and build on crucial skills. 
 
 ## Planned Features
 
