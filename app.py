@@ -9,6 +9,7 @@ def reset():
     st.session_state["name_input"] = ""
     st.session_state["username"] = ""
     st.session_state["lesson_started"] = False
+    st.session_state.pop("lesson_config", None)
 
 
 # Session state initialization
@@ -93,7 +94,7 @@ if nav == "Home":
                 ["Beginner", "Intermediate", "Advanced"],
                 index=None,
                 horizontal=True,
-                key="selected_difficulty"
+                key="difficulty"
             )
 
             if diff:
@@ -160,7 +161,16 @@ if nav == "Home":
                                 st.write("Enabled" if show_translation else "Disabled")
                         pratice_button = st.button("Start Practice!")
                         if pratice_button:
-                            pass
+                            st.session_state["lesson_config"] = {
+                                "username": st.session_state["username"],
+                                "difficulty": diff,
+                                "topic": topic,
+                                "methods": methods,
+                                "question_count": question_count,
+                                "translations": show_translation
+                            }
+
+    st.success("Your lesson is ready! Head over to the Practice tab.")
 
 
 
@@ -177,6 +187,10 @@ elif nav == "Lessons":
 # Practice page
 elif nav == "Practice":
     st.header("Practice")
+    if "lesson_config" in st.session_state:
+        st.write(st.session_state["lesson_config"])
+    else:
+        st.warning("Please create your lesson first.")
 
 
 # Analytics page
