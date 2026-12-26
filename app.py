@@ -3,44 +3,155 @@ import streamlit as st
 app_name = "LearnLuganda"
 language = "Luganda"
 
-st.title(f"{app_name} Language Application")
-st.subheader("Learning one word at a time.")
 
-st.divider()
-
-st.subheader("About")
-st.text(f"{app_name} is a language learning application. "
-        f"{language} is the language of the Buganda tribe of Uganda "
-        "that over 10 million individuals speak. With this application,"
-        " there exists practice, grammar lessons, and adaptive feedback "
-        "which allows one to review their mistakes and build on crucial "
-        "skills. ")
-st.markdown("**Start learning today!**")
-
-username = ""
-lesson_started = False 
-
-if "username" not in st.session_state:
-    st.session_state[username] = ""
-if "lesson_started" not in st.session_state:
-    st.session_state[lesson_started] = False
-
-name = st.text_input("Enter your name.").strip()
-learn_button = st.button(f"Learn {language}")
-if learn_button:
-    if name:
-        st.session_state[lesson_started] = True
-        st.session_state["username"] = name
-    else:
-        st.error("Please type in your name.")
-        
-reset_button = st.button("Reset")
-if reset_button:
+# Reset function
+def reset():
+    st.session_state["name_input"] = ""
     st.session_state["username"] = ""
     st.session_state["lesson_started"] = False
 
-if st.session_state["lesson_started"]:
-    st.success(f"Let's start diving into {language}, {st.session_state['username']}!")
+
+# Session state initialization
+if "username" not in st.session_state:
+    st.session_state["username"] = ""
+
+if "lesson_started" not in st.session_state:
+    st.session_state["lesson_started"] = False
 
 
-st.caption("--- UNDER DEVELOPMENT ---")
+# Sidebar navigation
+with st.sidebar:
+    st.title(app_name)
+
+    nav = st.radio(
+        "Navigation",
+        ["Home", "Lessons", "Practice", "Analytics", "AI Tutor"],
+        key="navbar"
+    )
+
+    st.divider()
+    st.caption("Under Development pookies!")
+
+
+# Homepage
+if nav == "Home":
+    st.title(f"{app_name} Language Application")
+    st.subheader("Learning one word at a time.")
+
+    st.divider()
+
+    with st.expander(f"About {app_name}"):
+        st.write(
+            f"{app_name} is a language-learning application. "
+            f"{language} is the language of the Baganda people of Uganda. "
+            "This application provides grammar lessons, practice exercises, "
+            "and adaptive feedback to help learners review their mistakes "
+            "and develop crucial language skills."
+        )
+
+    st.markdown("**Start learning today!**")
+
+    # User information
+    with st.container(border=True):
+        name = st.text_input("Enter your name.", key="name_input").strip()
+
+        left, right = st.columns([3, 1])
+
+        with left:
+            learn_button = st.button(
+                f"Learn {language}",
+                width="stretch"
+            )
+
+        with right:
+            st.button(
+                "Reset",
+                on_click=reset,
+                width="stretch"
+            )
+
+    # Name validation
+    if learn_button:
+        if name:
+            st.session_state["lesson_started"] = True
+            st.session_state["username"] = name
+        else:
+            st.error("Please type in your name.")
+
+    # Lesson preferences
+    if st.session_state["lesson_started"]:
+        st.success(
+            f"Let's start diving into {language}, "
+            f"{st.session_state['username']}!"
+        )
+
+        with st.container(border=True):
+            st.subheader("Lesson Preferences")
+
+            diff = st.radio(
+                "Choose your difficulty:",
+                ["Beginner", "Intermediate", "Advanced"],
+                index=None,
+                horizontal=True,
+                key="selected_difficulty"
+            )
+
+            if diff:
+                st.write(f"You selected {diff} difficulty.")
+
+                topic = st.selectbox(
+                    "Select your topic",
+                    [
+                        "Greetings",
+                        "Vocabulary",
+                        "Noun Classes",
+                        "Verb Conjugation",
+                        "Possessives",
+                        "Sentence Translation"
+                    ],
+                    index=None,
+                    placeholder="Choose a topic",
+                    key="selected_topic"
+                )
+
+                if topic:
+                    st.write(f"Your {diff} lesson will cover {topic}.")
+
+                    methods = st.multiselect(
+                        "Choose your preferred learning methods",
+                        ["Flashcards", "MCQ", "Written Translation", "Fill In"],
+                        key="methods"
+                    )
+
+                    if methods:
+                        st.write(f"Selected methods: {', '.join(methods)}")
+
+                    show_translation = st.checkbox(
+                        "Show translations",
+                        key="trans"
+                    )
+
+                    if show_translation:
+                        st.write("Translations enabled.")
+
+    st.caption("--- UNDER DEVELOPMENT ---")
+
+
+# Lessons page
+elif nav == "Lessons":
+    st.header("Lessons")
+
+
+# Practice page
+elif nav == "Practice":
+    st.header("Practice")
+
+
+# Analytics page
+elif nav == "Analytics":
+    st.header("Analytics")
+
+
+# AI Tutor page
+elif nav == "AI Tutor":
+    st.header("AI Tutor")
