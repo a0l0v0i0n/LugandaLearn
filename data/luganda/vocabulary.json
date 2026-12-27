@@ -1,0 +1,124 @@
+[
+    {
+        "id": "LUG001",
+        "word": "omuyizi",
+        "translations": [
+            "student",
+            "learner"
+        ],
+        "difficulty": "Beginner",
+        "category": "People",
+        "example": {
+            "sentence": "Omuyizi asoma.",
+            "translation": "The student studies."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "omuyizi",
+                "plural": "abayizi"
+            },
+            "noun_classes": [
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "id": "LUG002",
+        "word": "omusomesa",
+        "translations": [
+            "teacher",
+            "instructor"
+        ],
+        "difficulty": "Beginner",
+        "category": "People",
+        "example": {
+            "sentence": "Omusomesa ayigiriza.",
+            "translation": "The teacher teaches."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "omusomesa",
+                "plural": "abasomesa"
+            },
+            "noun_classes": [
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "id": "LUG003",
+        "word": "omwana",
+        "translations": [
+            "child"
+        ],
+        "difficulty": "Beginner",
+        "category": "People",
+        "example": {
+            "sentence": "Omwana atambula.",
+            "translation": "The child walks."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "omwana",
+                "plural": "abaana"
+            },
+            "noun_classes": [
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "id": "LUG004",
+        "word": "omusawo",
+        "translations": [
+            "doctor"
+        ],
+        "difficulty": "Beginner",
+        "category": "People",
+        "example": {
+            "sentence": "Omusawo mulungi.",
+            "translation": "The doctor is good"
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "omusawo",
+                "plural": "abasawo"
+            },
+            "noun_classes": [
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "id": "LUG005",
+        "word": "omuti",
+        "translations": [
+            "tree"
+        ],
+        "difficulty": "Easy",
+        "category": "Nature",
+        "example": {
+            "sentence": "Omuti mubi",
+            "translation": "The tree is bad."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "omuti",
+                "plural": "emiti"
+            },
+            "noun_classes": [
+                3,
+                4
+            ]
+        }
+    }
+]
