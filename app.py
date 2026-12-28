@@ -1,15 +1,33 @@
 import streamlit as st
+from utils import quiz_engine as qe
+from utils.data_loader import load_vocabulary
+import random
+
 
 app_name = "LearnLuganda"
 language = "Luganda"
 
 
-# Reset function
+# Reset functions
+def reset_quiz():
+    for key in [
+        "questions",
+        "current_index",
+        "score",
+        "answered",
+        "current_mcq",
+        "current_method",
+        "revealed"
+    ]:
+        st.session_state.pop(key, None)
+
+
 def reset():
     st.session_state["name_input"] = ""
     st.session_state["username"] = ""
     st.session_state["lesson_started"] = False
     st.session_state.pop("lesson_config", None)
+    reset_quiz()
 
 
 # Session state initialization
@@ -45,16 +63,19 @@ if nav == "Home":
         st.write(
             f"{app_name} is a language-learning application. "
             f"{language} is the language of the Baganda people of Uganda. "
-            "This application provides grammar lessons, practice exercises, "
-            "and adaptive feedback to help learners review their mistakes "
-            "and develop crucial language skills."
+            "This application aims to provide grammar lessons, practice "
+            "exercises, and adaptive feedback to help learners review "
+            "their mistakes and develop crucial language skills."
         )
 
     st.markdown("**Start learning today!**")
 
     # User information
     with st.container(border=True):
-        name = st.text_input("Enter your name.", key="name_input").strip()
+        name = st.text_input(
+            "Enter your name.",
+            key="name_input"
+        ).strip()
 
         left, right = st.columns([3, 1])
 
@@ -74,8 +95,9 @@ if nav == "Home":
     # Name validation
     if learn_button:
         if name:
-            st.session_state["lesson_started"] = True
             st.session_state["username"] = name
+            st.session_state["lesson_started"] = True
+
         else:
             st.error("Please type in your name.")
 
@@ -120,47 +142,65 @@ if nav == "Home":
 
                     methods = st.multiselect(
                         "Choose your preferred learning methods",
-                        ["Flashcards", "MCQ", "Written Translation", "Fill In"],
+                        [
+                            "Flashcards",
+                            "MCQ",
+                            "Written Translation"
+                        ],
                         key="methods"
                     )
+
                     show_translation = st.checkbox(
                         "Show translations",
                         key="trans"
                     )
 
                     if show_translation:
-                        st.write("Translations enabled.")                    
+                        st.write("Translations enabled.")
 
                     if methods:
                         st.write(f"Selected methods: {', '.join(methods)}")
+
                         question_count = st.slider(
-                        "Question Specifications",
-                        min_value=5,
-                        max_value=30,
-                        value=10,
-                        step=5,
-                        key="questions"
+                            "Question Specifications",
+                            min_value=5,
+                            max_value=30,
+                            value=10,
+                            step=5,
+                            key="question_count_slider"
                         )
-                        
+
+                        # Lesson summary
                         with st.container(border=True):
                             st.subheader("Your Lesson Summary")
-                            left, right = st.columns([1,1])
+
+                            left, right = st.columns([1, 1])
+
                             with left:
                                 st.write("**Learner**")
-                                st.write("Difficulty")
-                                st.write("Topic")
-                                st.write("Learning Methods")
-                                st.write("Questions")
-                                st.write("Translations")                                                                
+                                st.write("**Difficulty**")
+                                st.write("**Topic**")
+                                st.write("**Learning Methods**")
+                                st.write("**Questions**")
+                                st.write("**Translations**")
+
                             with right:
                                 st.write(st.session_state["username"])
                                 st.write(diff)
                                 st.write(topic)
-                                st.write(" ,".join(methods))
+                                st.write(", ".join(methods))
                                 st.write(question_count)
-                                st.write("Enabled" if show_translation else "Disabled")
-                        pratice_button = st.button("Start Practice!")
-                        if pratice_button:
+                                st.write(
+                                    "Enabled" if show_translation
+                                    else "Disabled"
+                                )
+
+                        # Save lesson configuration
+                        practice_button = st.button("Start Practice!")
+
+                        if practice_button:
+                            reset_quiz()
+
                             st.session_state["lesson_config"] = {
                                 "username": st.session_state["username"],
                                 "difficulty": diff,
@@ -170,11 +210,10 @@ if nav == "Home":
                                 "translations": show_translation
                             }
 
-    st.success("Your lesson is ready! Head over to the Practice tab.")
-
-
-
-
+                            st.success(
+                                "Your lesson is ready! "
+                                "Head over to the Practice tab."
+                            )
 
     st.caption("--- UNDER DEVELOPMENT ---")
 
@@ -187,8 +226,216 @@ elif nav == "Lessons":
 # Practice page
 elif nav == "Practice":
     st.header("Practice")
+
     if "lesson_config" in st.session_state:
-        st.write(st.session_state["lesson_config"])
+        config = st.session_state["lesson_config"]
+
+        # Initialize quiz
+        if "questions" not in st.session_state:
+            words = load_vocabulary()
+
+            filtered_words = qe.filter_vocabulary(
+                words,
+                config["difficulty"]
+            )
+
+            st.session_state["questions"] = qe.generate_questions(
+                filtered_words,
+                config["question_count"]
+            )
+
+            st.session_state["current_index"] = 0
+            st.session_state["score"] = 0
+            st.session_state["answered"] = False
+
+        # Retrieve quiz state
+        questions = st.session_state["questions"]
+        index = st.session_state["current_index"]
+
+        # Check available questions
+        if not questions:
+            st.warning("No vocabulary available for this difficulty.")
+
+        elif index < len(questions):
+            current_entry = questions[index]
+
+            st.subheader(f"Question {index + 1} of {len(questions)}")
+
+            # Select learning method
+            if "current_method" not in st.session_state:
+                st.session_state["current_method"] = random.choice(
+                    config["methods"]
+                )
+
+            method = st.session_state["current_method"]
+
+            # Multiple-choice questions
+            if method == "MCQ":
+
+                if "current_mcq" not in st.session_state:
+                    st.session_state["current_mcq"] = qe.generate_mcq(
+                        current_entry,
+                        questions
+                    )
+
+                mcq = st.session_state["current_mcq"]
+
+                st.write(mcq["question"])
+
+                user_answer = st.radio(
+                    "Select your answer",
+                    mcq["choices"],
+                    index=None,
+                    key=f"mcq_{index}"
+                )
+
+                if st.button("Submit"):
+
+                    if st.session_state["answered"]:
+                        st.warning(
+                            "You have already answered this question."
+                        )
+
+                    elif not user_answer:
+                        st.warning("Select an answer before continuing.")
+
+                    else:
+                        is_correct = qe.check_mcq_answer(
+                            user_answer,
+                            mcq["correct_answer"]
+                        )
+
+                        if is_correct:
+                            st.session_state["score"] += 1
+                            st.success("Correct!")
+
+                        else:
+                            st.error(
+                                f"Incorrect! The answer is "
+                                f"{mcq['correct_answer']}."
+                            )
+
+                        st.session_state["answered"] = True
+
+            # Written translation questions
+            elif method == "Written Translation":
+
+                written = qe.generate_written(current_entry)
+
+                st.write(written["question"])
+
+                user_answer = st.text_input(
+                    "Input your answer",
+                    key=f"written_{index}"
+                ).strip()
+
+                if st.button("Submit"):
+
+                    if st.session_state["answered"]:
+                        st.warning(
+                            "You have already answered this question."
+                        )
+
+                    elif not user_answer:
+                        st.warning("Provide an answer.")
+
+                    else:
+                        is_correct = qe.check_written_answer(
+                            user_answer,
+                            written["accepted_answers"]
+                        )
+
+                        if is_correct:
+                            st.session_state["score"] += 1
+                            st.success("Correct!")
+
+                        else:
+                            st.error(
+                                "Incorrect! Accepted answers: "
+                                f"{', '.join(written['accepted_answers'])}"
+                            )
+
+                        st.session_state["answered"] = True
+
+            # Flashcards
+            elif method == "Flashcards":
+
+                flashcard = qe.generate_flashcard(current_entry)
+
+                if "revealed" not in st.session_state:
+                    st.session_state["revealed"] = False
+
+                with st.container(border=True):
+                    st.subheader(flashcard["front"])
+
+                    if not st.session_state["revealed"]:
+
+                        if st.button("Reveal Answer"):
+                            st.session_state["revealed"] = True
+                            st.rerun()
+
+                    if st.session_state["revealed"]:
+                        st.divider()
+
+                        st.write(
+                            f"**Translation:** {', '.join(flashcard['back'])}"
+                        )
+
+                        st.write(
+                            f"**Example:** {flashcard['example']}"
+                        )
+
+                        if config["translations"]:
+                            st.write(
+                                f"**English:** "
+                                f"{flashcard['example_translation']}"
+                            )
+
+                        st.divider()
+
+                        if not st.session_state["answered"]:
+                            st.write("Did you know this word?")
+
+                            left, right = st.columns(2)
+
+                            with left:
+                                knew_it = st.button(
+                                    "I knew it!",
+                                    width="stretch"
+                                )
+
+                            with right:
+                                didnt_know = st.button(
+                                    "I didn't know it",
+                                    width="stretch"
+                                )
+
+                            if knew_it:
+                                st.session_state["score"] += 1
+                                st.session_state["answered"] = True
+                                st.success("Great job!")
+
+                            elif didnt_know:
+                                st.session_state["answered"] = True
+                                st.info("Keep practicing!")
+
+            # Question progression
+            if st.session_state["answered"]:
+
+                if st.button("Next Question"):
+                    st.session_state["current_index"] += 1
+                    st.session_state["answered"] = False
+
+                    st.session_state.pop("current_mcq", None)
+                    st.session_state.pop("current_method", None)
+                    st.session_state.pop("revealed", None)
+
+                    st.rerun()
+
+        # Quiz completion
+        else:
+            st.success("Quiz completed!")
+
     else:
         st.warning("Please create your lesson first.")
 

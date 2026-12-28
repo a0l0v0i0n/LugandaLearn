@@ -74,7 +74,7 @@ if __name__ == "__main__":
             "noun_classes": [3, 4]
         }
     }
-    add_vocabulary(load_vocabulary()[0])
+    
     
     print(add_vocabulary(newentry))
     print(len(load_vocabulary()))
