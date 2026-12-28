@@ -20,7 +20,10 @@ def reset_quiz():
         "revealed"
     ]:
         st.session_state.pop(key, None)
-
+def return_home():
+    reset_quiz()
+    st.session_state.pop("lesson_config", None)
+    st.session_state["navbar"] = "Home"
 
 def reset():
     st.session_state["name_input"] = ""
@@ -435,6 +438,76 @@ elif nav == "Practice":
         # Quiz completion
         else:
             st.success("Quiz completed!")
+
+            correct = st.session_state["score"]
+            total = len(questions)
+            incorrect = total - correct
+
+            percentage = qe.calculate_score(correct, total)
+
+            st.header("Your Results")
+
+            with st.container(border=True):
+                col1, col2, col3 = st.columns(3)
+
+                with col1:
+                    st.metric("Accuracy", f"{percentage:.2f}%")
+
+                with col2:
+                    st.metric("Correct", correct)
+
+                with col3:
+                    st.metric("Incorrect", incorrect)
+
+                st.divider()
+
+                st.progress(percentage / 100)
+
+                st.write(
+                    f"You answered **{correct} out of {total}** "
+                    "questions correctly."
+                )
+
+            # Performance feedback
+            if percentage == 100:
+                st.success("Perfect score! Excellent work!")
+                st.balloons()
+
+            elif percentage >= 80:
+                st.success("Great job! You're making excellent progress.")
+
+            elif percentage >= 60:
+                st.info("Good effort! A little more practice will help.")
+
+            else:
+                st.warning("Keep practicing! Review these words and try again.")
+
+            # Lesson summary
+            with st.expander("View Lesson Details"):
+                st.write(f"**Learner:** {config['username']}")
+                st.write(f"**Difficulty:** {config['difficulty']}")
+                st.write(f"**Topic:** {config['topic']}")
+                st.write(f"**Learning Methods:** {', '.join(config['methods'])}")
+                st.write(f"**Questions Completed:** {total}")
+
+            st.divider()
+
+            # Restart and navigation
+            left, right = st.columns(2)
+
+            with left:
+                st.button(
+                    "Practice Again",
+                    on_click=reset_quiz,
+                    width="stretch"
+                )
+
+            with right:
+                st.button(
+                    "Return Home",
+                    on_click=return_home,
+                    width="stretch"
+                )
 
     else:
         st.warning("Please create your lesson first.")
