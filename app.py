@@ -128,12 +128,10 @@ if nav == "Home":
                 topic = st.selectbox(
                     "Select your topic",
                     [
-                        "Greetings",
                         "Vocabulary",
                         "Noun Classes",
                         "Verb Conjugation",
-                        "Possessives",
-                        "Sentence Translation"
+                        "Adjectives"
                     ],
                     index=None,
                     placeholder="Choose a topic",
@@ -239,7 +237,8 @@ elif nav == "Practice":
 
             filtered_words = qe.filter_vocabulary(
                 words,
-                config["difficulty"]
+                config["difficulty"],
+                config["topic"]
             )
 
             st.session_state["questions"] = qe.generate_questions(

@@ -1,6 +1,18 @@
 import random
-def filter_vocabulary(vocabulary, difficulty):
-    return [entry for entry in vocabulary if entry["difficulty"] == difficulty]
+def filter_vocabulary(vocabulary, difficulty,topic="Vocabulary"):
+    topic_map = {
+        "Noun Classes": "noun",
+        "Verb Conjugation": "verb",
+        "Adjectives": "adjective"
+    }
+    if topic != "Vocabulary" and topic not in topic_map:
+        return []
+    
+    grammar_type = topic_map.get(topic)
+    return [entry for entry in vocabulary if entry["difficulty"] == difficulty 
+            and(grammar_type is None 
+            or entry["grammar_type"]["type"] == grammar_type)
+            ]
 
 def generate_questions(vocabulary, question_count):
     return random.sample(vocabulary, min(question_count, len(vocabulary)))
