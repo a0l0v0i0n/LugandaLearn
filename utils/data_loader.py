@@ -43,6 +43,29 @@ def validate_entry(entry):
             return False
         
     return True
+
+def add_vocabulary_batch(entries):
+    vocabulary = load_vocabulary()
+    vocabulary_ids = {item["id"] for item in vocabulary}
+    added_count = 0
+    for entry in entries:
+        if not validate_entry(entry):
+            continue
+        elif entry["id"] in vocabulary_ids:
+            continue
+        else:
+            vocabulary.append(entry)
+            
+            vocabulary_ids.add(entry["id"])
+            added_count += 1
+    if added_count > 0:
+        save_vocabulary(vocabulary)
+    return added_count
+
+            
+
+
+
     
 if __name__ == "__main__":
     words = load_vocabulary()
