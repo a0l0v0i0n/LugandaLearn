@@ -246,6 +246,9 @@ elif nav == "Practice":
                 filtered_words,
                 config["question_count"]
             )
+            st.write("Selected difficulty:", config["difficulty"])
+            st.write("Total vocabulary:", len(words))
+            st.write("Filtered vocabulary:", len(filtered_words))
 
             st.session_state["current_index"] = 0
             st.session_state["score"] = 0

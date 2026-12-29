@@ -3,7 +3,7 @@ def filter_vocabulary(vocabulary, difficulty):
     return [entry for entry in vocabulary if entry["difficulty"] == difficulty]
 
 def generate_questions(vocabulary, question_count):
-    random.sample(vocabulary, min(question_count, len(vocabulary)))
+    return random.sample(vocabulary, min(question_count, len(vocabulary)))
 
 def generate_mcq(entry, vocabulary):
     correct_answer = entry["translations"][0]
