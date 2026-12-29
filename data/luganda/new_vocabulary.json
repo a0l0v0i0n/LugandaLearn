@@ -1,0 +1,2487 @@
+[
+    {
+        "id": "LUG006",
+        "word": "omuntu",
+        "translations": [
+            "person",
+            "human being"
+        ],
+        "difficulty": "Beginner",
+        "category": "People",
+        "example": {
+            "sentence": "Omuntu ayingira mu nnyumba.",
+            "translation": "A person enters the house."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "omuntu",
+                "plural": "abantu"
+            },
+            "noun_classes": [
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "id": "LUG007",
+        "word": "omulenzi",
+        "translations": [
+            "boy"
+        ],
+        "difficulty": "Beginner",
+        "category": "People",
+        "example": {
+            "sentence": "Omulenzi azannya omupiira.",
+            "translation": "The boy plays football."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "omulenzi",
+                "plural": "abalenzi"
+            },
+            "noun_classes": [
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "id": "LUG008",
+        "word": "omuwala",
+        "translations": [
+            "girl"
+        ],
+        "difficulty": "Beginner",
+        "category": "People",
+        "example": {
+            "sentence": "Omuwala asoma ekitabo.",
+            "translation": "The girl reads a book."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "omuwala",
+                "plural": "abawala"
+            },
+            "noun_classes": [
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "id": "LUG009",
+        "word": "omukozi",
+        "translations": [
+            "worker",
+            "employee"
+        ],
+        "difficulty": "Intermediate",
+        "category": "People",
+        "example": {
+            "sentence": "Omukozi atuuka ku makya.",
+            "translation": "The worker arrives in the morning."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "omukozi",
+                "plural": "abakozi"
+            },
+            "noun_classes": [
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "id": "LUG010",
+        "word": "omugenyi",
+        "translations": [
+            "guest",
+            "visitor"
+        ],
+        "difficulty": "Intermediate",
+        "category": "People",
+        "example": {
+            "sentence": "Omugenyi ava mu Kampala.",
+            "translation": "The visitor comes from Kampala."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "omugenyi",
+                "plural": "abagenyi"
+            },
+            "noun_classes": [
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "id": "LUG011",
+        "word": "omutunzi",
+        "translations": [
+            "seller",
+            "vendor"
+        ],
+        "difficulty": "Advanced",
+        "category": "People",
+        "example": {
+            "sentence": "Omutunzi atunda emiyembe mu katale.",
+            "translation": "The vendor sells mangoes at the market."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "omutunzi",
+                "plural": "abatunzi"
+            },
+            "noun_classes": [
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "id": "LUG012",
+        "word": "maama",
+        "translations": [
+            "mother",
+            "mom",
+            "mum"
+        ],
+        "difficulty": "Beginner",
+        "category": "Family",
+        "example": {
+            "sentence": "Maama afumba emmere.",
+            "translation": "Mom cooks food."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "maama",
+                "plural": "bamaama"
+            },
+            "noun_classes": [
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "id": "LUG013",
+        "word": "taata",
+        "translations": [
+            "father",
+            "dad"
+        ],
+        "difficulty": "Beginner",
+        "category": "Family",
+        "example": {
+            "sentence": "Taata ali waka.",
+            "translation": "Dad is at home."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "taata",
+                "plural": "bataata"
+            },
+            "noun_classes": [
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "id": "LUG014",
+        "word": "omuzadde",
+        "translations": [
+            "parent"
+        ],
+        "difficulty": "Beginner",
+        "category": "Family",
+        "example": {
+            "sentence": "Omuzadde ayamba omwana.",
+            "translation": "The parent helps the child."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "omuzadde",
+                "plural": "abazadde"
+            },
+            "noun_classes": [
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "id": "LUG015",
+        "word": "omuganda",
+        "translations": [
+            "sibling",
+            "brother",
+            "sister"
+        ],
+        "difficulty": "Intermediate",
+        "category": "Family",
+        "example": {
+            "sentence": "Omuganda wange asoma Oluganda.",
+            "translation": "My sibling studies Luganda."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "omuganda",
+                "plural": "abaganda"
+            },
+            "noun_classes": [
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "id": "LUG016",
+        "word": "omwana ow'obulenzi",
+        "translations": [
+            "son",
+            "male child"
+        ],
+        "difficulty": "Intermediate",
+        "category": "Family",
+        "example": {
+            "sentence": "Alina omwana ow'obulenzi omu.",
+            "translation": "She has one son."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "omwana ow'obulenzi",
+                "plural": "abaana ab'obulenzi"
+            },
+            "noun_classes": [
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "id": "LUG017",
+        "word": "omwana ow'obuwala",
+        "translations": [
+            "daughter",
+            "female child"
+        ],
+        "difficulty": "Intermediate",
+        "category": "Family",
+        "example": {
+            "sentence": "Omwana wange ow'obuwala ayimba bulungi.",
+            "translation": "My daughter sings well."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "omwana ow'obuwala",
+                "plural": "abaana ab'obuwala"
+            },
+            "noun_classes": [
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "id": "LUG018",
+        "word": "omuzzukulu",
+        "translations": [
+            "grandchild"
+        ],
+        "difficulty": "Advanced",
+        "category": "Family",
+        "example": {
+            "sentence": "Omuzzukulu ayamba jjajja we.",
+            "translation": "The grandchild helps their grandparent."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "omuzzukulu",
+                "plural": "abazzukulu"
+            },
+            "noun_classes": [
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "id": "LUG019",
+        "word": "omulongo",
+        "translations": [
+            "twin"
+        ],
+        "difficulty": "Advanced",
+        "category": "Family",
+        "example": {
+            "sentence": "Omulongo omu ali ku ssomero.",
+            "translation": "One twin is at school."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "omulongo",
+                "plural": "abalongo"
+            },
+            "noun_classes": [
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "id": "LUG020",
+        "word": "omuko",
+        "translations": [
+            "son-in-law",
+            "brother-in-law"
+        ],
+        "difficulty": "Advanced",
+        "category": "Family",
+        "example": {
+            "sentence": "Omuko waffe ajja enkya.",
+            "translation": "Our son-in-law is coming tomorrow."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "omuko",
+                "plural": "abako"
+            },
+            "noun_classes": [
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "id": "LUG021",
+        "word": "omusika",
+        "translations": [
+            "heir",
+            "successor"
+        ],
+        "difficulty": "Advanced",
+        "category": "Family",
+        "example": {
+            "sentence": "Omusika wa taata ali wano.",
+            "translation": "My father's heir is here."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "omusika",
+                "plural": "abasika"
+            },
+            "noun_classes": [
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "id": "LUG022",
+        "word": "eryenvu",
+        "translations": [
+            "banana",
+            "ripe banana"
+        ],
+        "difficulty": "Beginner",
+        "category": "Food and drinks",
+        "example": {
+            "sentence": "Omwana alya eryenvu.",
+            "translation": "The child eats a banana."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "eryenvu",
+                "plural": "amenvu"
+            },
+            "noun_classes": [
+                5,
+                6
+            ]
+        }
+    },
+    {
+        "id": "LUG023",
+        "word": "omucungwa",
+        "translations": [
+            "orange",
+            "orange fruit"
+        ],
+        "difficulty": "Beginner",
+        "category": "Food and drinks",
+        "example": {
+            "sentence": "Njagala omucungwa gumu.",
+            "translation": "I want one orange."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "omucungwa",
+                "plural": "emicungwa"
+            },
+            "noun_classes": [
+                3,
+                4
+            ]
+        }
+    },
+    {
+        "id": "LUG024",
+        "word": "omuyembe",
+        "translations": [
+            "mango"
+        ],
+        "difficulty": "Beginner",
+        "category": "Food and drinks",
+        "example": {
+            "sentence": "Omuyembe guno guwooma.",
+            "translation": "This mango tastes good."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "omuyembe",
+                "plural": "emiyembe"
+            },
+            "noun_classes": [
+                3,
+                4
+            ]
+        }
+    },
+    {
+        "id": "LUG025",
+        "word": "eggi",
+        "translations": [
+            "egg"
+        ],
+        "difficulty": "Beginner",
+        "category": "Food and drinks",
+        "example": {
+            "sentence": "Maama afumba eggi.",
+            "translation": "Mom cooks an egg."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "eggi",
+                "plural": "amagi"
+            },
+            "noun_classes": [
+                5,
+                6
+            ]
+        }
+    },
+    {
+        "id": "LUG026",
+        "word": "ekitooke",
+        "translations": [
+            "cooking banana",
+            "plantain"
+        ],
+        "difficulty": "Intermediate",
+        "category": "Food and drinks",
+        "example": {
+            "sentence": "Taata aleeta ekitooke.",
+            "translation": "Dad brings a cooking banana."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "ekitooke",
+                "plural": "ebitooke"
+            },
+            "noun_classes": [
+                7,
+                8
+            ]
+        }
+    },
+    {
+        "id": "LUG027",
+        "word": "ekijanjaalo",
+        "translations": [
+            "bean"
+        ],
+        "difficulty": "Intermediate",
+        "category": "Food and drinks",
+        "example": {
+            "sentence": "Ekijanjaalo kigudde wansi.",
+            "translation": "A bean has fallen on the ground."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "ekijanjaalo",
+                "plural": "ebijanjaalo"
+            },
+            "noun_classes": [
+                7,
+                8
+            ]
+        }
+    },
+    {
+        "id": "LUG028",
+        "word": "ekyennyanja",
+        "translations": [
+            "fish"
+        ],
+        "difficulty": "Intermediate",
+        "category": "Food and drinks",
+        "example": {
+            "sentence": "Tugula ekyennyanja ku katale.",
+            "translation": "We buy fish at the market."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "ekyennyanja",
+                "plural": "ebyennyanja"
+            },
+            "noun_classes": [
+                7,
+                8
+            ]
+        }
+    },
+    {
+        "id": "LUG029",
+        "word": "ekikajjo",
+        "translations": [
+            "sugarcane",
+            "sugar cane"
+        ],
+        "difficulty": "Advanced",
+        "category": "Food and drinks",
+        "example": {
+            "sentence": "Abayizi balya ebikajjo.",
+            "translation": "The students eat sugarcane."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "ekikajjo",
+                "plural": "ebikajjo"
+            },
+            "noun_classes": [
+                7,
+                8
+            ]
+        }
+    },
+    {
+        "id": "LUG030",
+        "word": "ekinyobwa",
+        "translations": [
+            "peanut",
+            "groundnut"
+        ],
+        "difficulty": "Advanced",
+        "category": "Food and drinks",
+        "example": {
+            "sentence": "Afumba ebinyobwa n'emmere.",
+            "translation": "She cooks groundnuts with the food."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "ekinyobwa",
+                "plural": "ebinyobwa"
+            },
+            "noun_classes": [
+                7,
+                8
+            ]
+        }
+    },
+    {
+        "id": "LUG031",
+        "word": "ekyokunywa",
+        "translations": [
+            "drink",
+            "beverage"
+        ],
+        "difficulty": "Advanced",
+        "category": "Food and drinks",
+        "example": {
+            "sentence": "Omugenyi asaba ekyokunywa.",
+            "translation": "The guest asks for a drink."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "ekyokunywa",
+                "plural": "ebyokunywa"
+            },
+            "noun_classes": [
+                7,
+                8
+            ]
+        }
+    },
+    {
+        "id": "LUG032",
+        "word": "essomero",
+        "translations": [
+            "school"
+        ],
+        "difficulty": "Beginner",
+        "category": "Places",
+        "example": {
+            "sentence": "Essomero lyaffe ddene.",
+            "translation": "Our school is big."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "essomero",
+                "plural": "amasomero"
+            },
+            "noun_classes": [
+                5,
+                6
+            ]
+        }
+    },
+    {
+        "id": "LUG033",
+        "word": "ennyumba",
+        "translations": [
+            "house"
+        ],
+        "difficulty": "Beginner",
+        "category": "Places",
+        "example": {
+            "sentence": "Ennyumba yaffe eri kumpi.",
+            "translation": "Our house is nearby."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "ennyumba",
+                "plural": "ennyumba"
+            },
+            "noun_classes": [
+                9,
+                10
+            ]
+        }
+    },
+    {
+        "id": "LUG034",
+        "word": "ekibuga",
+        "translations": [
+            "city",
+            "town"
+        ],
+        "difficulty": "Beginner",
+        "category": "Places",
+        "example": {
+            "sentence": "Kampala kibuga kinene.",
+            "translation": "Kampala is a big city."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "ekibuga",
+                "plural": "ebibuga"
+            },
+            "noun_classes": [
+                7,
+                8
+            ]
+        }
+    },
+    {
+        "id": "LUG035",
+        "word": "ekyalo",
+        "translations": [
+            "village"
+        ],
+        "difficulty": "Intermediate",
+        "category": "Places",
+        "example": {
+            "sentence": "Ekyalo kyaffe kiri wala.",
+            "translation": "Our village is far away."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "ekyalo",
+                "plural": "ebyalo"
+            },
+            "noun_classes": [
+                7,
+                8
+            ]
+        }
+    },
+    {
+        "id": "LUG036",
+        "word": "akatale",
+        "translations": [
+            "market"
+        ],
+        "difficulty": "Intermediate",
+        "category": "Places",
+        "example": {
+            "sentence": "Tugenda mu katale buli Lwamukaaga.",
+            "translation": "We go to the market every Saturday."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "akatale",
+                "plural": "obutale"
+            },
+            "noun_classes": [
+                12,
+                13
+            ]
+        }
+    },
+    {
+        "id": "LUG037",
+        "word": "eddwaliro",
+        "translations": [
+            "hospital",
+            "clinic"
+        ],
+        "difficulty": "Intermediate",
+        "category": "Places",
+        "example": {
+            "sentence": "Omusawo akolera mu ddwaliro.",
+            "translation": "The doctor works in a hospital."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "eddwaliro",
+                "plural": "amalwaliro"
+            },
+            "noun_classes": [
+                5,
+                6
+            ]
+        }
+    },
+    {
+        "id": "LUG038",
+        "word": "ekibiina",
+        "translations": [
+            "class",
+            "group"
+        ],
+        "difficulty": "Intermediate",
+        "category": "Places",
+        "example": {
+            "sentence": "Ekibiina kyaffe kirimu abayizi amakumi abiri.",
+            "translation": "Our class has twenty students."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "ekibiina",
+                "plural": "ebibiina"
+            },
+            "noun_classes": [
+                7,
+                8
+            ]
+        }
+    },
+    {
+        "id": "LUG039",
+        "word": "ekisaawe",
+        "translations": [
+            "field",
+            "playing field"
+        ],
+        "difficulty": "Advanced",
+        "category": "Places",
+        "example": {
+            "sentence": "Abalenzi bazannya ku kisaawe.",
+            "translation": "The boys play on the field."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "ekisaawe",
+                "plural": "ebisaawe"
+            },
+            "noun_classes": [
+                7,
+                8
+            ]
+        }
+    },
+    {
+        "id": "LUG040",
+        "word": "ekizinga",
+        "translations": [
+            "island"
+        ],
+        "difficulty": "Advanced",
+        "category": "Places",
+        "example": {
+            "sentence": "Ekizinga kiri mu nnyanja.",
+            "translation": "The island is in the lake."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "ekizinga",
+                "plural": "ebizinga"
+            },
+            "noun_classes": [
+                7,
+                8
+            ]
+        }
+    },
+    {
+        "id": "LUG041",
+        "word": "ekifo",
+        "translations": [
+            "place",
+            "location"
+        ],
+        "difficulty": "Advanced",
+        "category": "Places",
+        "example": {
+            "sentence": "Ekifo kino kirungi nnyo.",
+            "translation": "This place is very beautiful."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "ekifo",
+                "plural": "ebifo"
+            },
+            "noun_classes": [
+                7,
+                8
+            ]
+        }
+    },
+    {
+        "id": "LUG042",
+        "word": "ekitabo",
+        "translations": [
+            "book"
+        ],
+        "difficulty": "Beginner",
+        "category": "Everyday objects",
+        "example": {
+            "sentence": "Ekitabo kyange kiri ku mmeeza.",
+            "translation": "My book is on the table."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "ekitabo",
+                "plural": "ebitabo"
+            },
+            "noun_classes": [
+                7,
+                8
+            ]
+        }
+    },
+    {
+        "id": "LUG043",
+        "word": "ekikopo",
+        "translations": [
+            "cup"
+        ],
+        "difficulty": "Beginner",
+        "category": "Everyday objects",
+        "example": {
+            "sentence": "Ekikopo kirimu amazzi.",
+            "translation": "There is water in the cup."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "ekikopo",
+                "plural": "ebikopo"
+            },
+            "noun_classes": [
+                7,
+                8
+            ]
+        }
+    },
+    {
+        "id": "LUG044",
+        "word": "entebe",
+        "translations": [
+            "chair",
+            "seat"
+        ],
+        "difficulty": "Beginner",
+        "category": "Everyday objects",
+        "example": {
+            "sentence": "Omusomesa atudde ku ntebe.",
+            "translation": "The teacher is sitting on a chair."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "entebe",
+                "plural": "entebe"
+            },
+            "noun_classes": [
+                9,
+                10
+            ]
+        }
+    },
+    {
+        "id": "LUG045",
+        "word": "omulyango",
+        "translations": [
+            "door",
+            "doorway"
+        ],
+        "difficulty": "Intermediate",
+        "category": "Everyday objects",
+        "example": {
+            "sentence": "Ggulawo omulyango.",
+            "translation": "Open the door."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "omulyango",
+                "plural": "emiryango"
+            },
+            "noun_classes": [
+                3,
+                4
+            ]
+        }
+    },
+    {
+        "id": "LUG046",
+        "word": "ensawo",
+        "translations": [
+            "bag"
+        ],
+        "difficulty": "Intermediate",
+        "category": "Everyday objects",
+        "example": {
+            "sentence": "Ebitabo biri mu nsawo.",
+            "translation": "The books are in the bag."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "ensawo",
+                "plural": "ensawo"
+            },
+            "noun_classes": [
+                9,
+                10
+            ]
+        }
+    },
+    {
+        "id": "LUG047",
+        "word": "ekitanda",
+        "translations": [
+            "bed"
+        ],
+        "difficulty": "Intermediate",
+        "category": "Everyday objects",
+        "example": {
+            "sentence": "Omwana yeebase ku kitanda.",
+            "translation": "The child is asleep on the bed."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "ekitanda",
+                "plural": "ebitanda"
+            },
+            "noun_classes": [
+                7,
+                8
+            ]
+        }
+    },
+    {
+        "id": "LUG048",
+        "word": "ekisumuluzo",
+        "translations": [
+            "key"
+        ],
+        "difficulty": "Advanced",
+        "category": "Everyday objects",
+        "example": {
+            "sentence": "Nnoonya ekisumuluzo kyange.",
+            "translation": "I am looking for my key."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "ekisumuluzo",
+                "plural": "ebisumuluzo"
+            },
+            "noun_classes": [
+                7,
+                8
+            ]
+        }
+    },
+    {
+        "id": "LUG049",
+        "word": "ekijiiko",
+        "translations": [
+            "spoon"
+        ],
+        "difficulty": "Advanced",
+        "category": "Everyday objects",
+        "example": {
+            "sentence": "Nkozesa ekijiiko okulya.",
+            "translation": "I use a spoon to eat."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "ekijiiko",
+                "plural": "ebijiiko"
+            },
+            "noun_classes": [
+                7,
+                8
+            ]
+        }
+    },
+    {
+        "id": "LUG050",
+        "word": "ekibbo",
+        "translations": [
+            "basket"
+        ],
+        "difficulty": "Advanced",
+        "category": "Everyday objects",
+        "example": {
+            "sentence": "Maama atadde amenvu mu kibbo.",
+            "translation": "Mom has put bananas in the basket."
+        },
+        "grammar_type": {
+            "type": "noun",
+            "forms": {
+                "singular": "ekibbo",
+                "plural": "ebibbo"
+            },
+            "noun_classes": [
+                7,
+                8
+            ]
+        }
+    },
+    {
+        "id": "LUG051",
+        "word": "okusoma",
+        "translations": [
+            "read",
+            "to read",
+            "study",
+            "to study"
+        ],
+        "difficulty": "Beginner",
+        "category": "Verbs",
+        "example": {
+            "sentence": "Nsoma ekitabo buli kiro.",
+            "translation": "I read a book every night."
+        },
+        "grammar_type": {
+            "type": "verb",
+            "forms": {
+                "present": {
+                    "affirmative": {
+                        "first_singular": "nsoma",
+                        "second_singular": "osoma",
+                        "third_singular": "asoma",
+                        "first_plural": "tusoma",
+                        "second_plural": "musoma",
+                        "third_plural": "basoma"
+                    },
+                    "negative": {
+                        "first_singular": "sisoma",
+                        "second_singular": "tosoma",
+                        "third_singular": "tasoma",
+                        "first_plural": "tetusoma",
+                        "second_plural": "temusoma",
+                        "third_plural": "tebasoma"
+                    }
+                },
+                "past": {
+                    "affirmative": {
+                        "first_singular": "nnasoma",
+                        "second_singular": "wasoma",
+                        "third_singular": "yasoma",
+                        "first_plural": "twasoma",
+                        "second_plural": "mwasoma",
+                        "third_plural": "baasoma"
+                    },
+                    "negative": {
+                        "first_singular": "saasoma",
+                        "second_singular": "tewasoma",
+                        "third_singular": "teyasoma",
+                        "first_plural": "tetwasoma",
+                        "second_plural": "temwasoma",
+                        "third_plural": "tebaasoma"
+                    }
+                },
+                "future": {
+                    "affirmative": {
+                        "first_singular": "nja kusoma",
+                        "second_singular": "ojja kusoma",
+                        "third_singular": "ajja kusoma",
+                        "first_plural": "tujja kusoma",
+                        "second_plural": "mujja kusoma",
+                        "third_plural": "bajja kusoma"
+                    },
+                    "negative": {
+                        "first_singular": "sijja kusoma",
+                        "second_singular": "tojja kusoma",
+                        "third_singular": "tajja kusoma",
+                        "first_plural": "tetujja kusoma",
+                        "second_plural": "temujja kusoma",
+                        "third_plural": "tebajja kusoma"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "id": "LUG052",
+        "word": "okugenda",
+        "translations": [
+            "go",
+            "to go"
+        ],
+        "difficulty": "Beginner",
+        "category": "Verbs",
+        "example": {
+            "sentence": "Tugenda ku ssomero.",
+            "translation": "We go to school."
+        },
+        "grammar_type": {
+            "type": "verb",
+            "forms": {
+                "present": {
+                    "affirmative": {
+                        "first_singular": "ngenda",
+                        "second_singular": "ogenda",
+                        "third_singular": "agenda",
+                        "first_plural": "tugenda",
+                        "second_plural": "mugenda",
+                        "third_plural": "bagenda"
+                    },
+                    "negative": {
+                        "first_singular": "sigenda",
+                        "second_singular": "togenda",
+                        "third_singular": "tagenda",
+                        "first_plural": "tetugenda",
+                        "second_plural": "temugenda",
+                        "third_plural": "tebagenda"
+                    }
+                },
+                "past": {
+                    "affirmative": {
+                        "first_singular": "nnagenda",
+                        "second_singular": "wagenda",
+                        "third_singular": "yagenda",
+                        "first_plural": "twagenda",
+                        "second_plural": "mwagenda",
+                        "third_plural": "baagenda"
+                    },
+                    "negative": {
+                        "first_singular": "saagenda",
+                        "second_singular": "tewagenda",
+                        "third_singular": "teyagenda",
+                        "first_plural": "tetwagenda",
+                        "second_plural": "temwagenda",
+                        "third_plural": "tebaagenda"
+                    }
+                },
+                "future": {
+                    "affirmative": {
+                        "first_singular": "nja kugenda",
+                        "second_singular": "ojja kugenda",
+                        "third_singular": "ajja kugenda",
+                        "first_plural": "tujja kugenda",
+                        "second_plural": "mujja kugenda",
+                        "third_plural": "bajja kugenda"
+                    },
+                    "negative": {
+                        "first_singular": "sijja kugenda",
+                        "second_singular": "tojja kugenda",
+                        "third_singular": "tajja kugenda",
+                        "first_plural": "tetujja kugenda",
+                        "second_plural": "temujja kugenda",
+                        "third_plural": "tebajja kugenda"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "id": "LUG053",
+        "word": "okukola",
+        "translations": [
+            "work",
+            "to work",
+            "do",
+            "to do",
+            "make",
+            "to make"
+        ],
+        "difficulty": "Beginner",
+        "category": "Verbs",
+        "example": {
+            "sentence": "Taata akola buli lunaku.",
+            "translation": "Dad works every day."
+        },
+        "grammar_type": {
+            "type": "verb",
+            "forms": {
+                "present": {
+                    "affirmative": {
+                        "first_singular": "nkola",
+                        "second_singular": "okola",
+                        "third_singular": "akola",
+                        "first_plural": "tukola",
+                        "second_plural": "mukola",
+                        "third_plural": "bakola"
+                    },
+                    "negative": {
+                        "first_singular": "sikola",
+                        "second_singular": "tokola",
+                        "third_singular": "takola",
+                        "first_plural": "tetukola",
+                        "second_plural": "temukola",
+                        "third_plural": "tebakola"
+                    }
+                },
+                "past": {
+                    "affirmative": {
+                        "first_singular": "nnakola",
+                        "second_singular": "wakola",
+                        "third_singular": "yakola",
+                        "first_plural": "twakola",
+                        "second_plural": "mwakola",
+                        "third_plural": "baakola"
+                    },
+                    "negative": {
+                        "first_singular": "saakola",
+                        "second_singular": "tewakola",
+                        "third_singular": "teyakola",
+                        "first_plural": "tetwakola",
+                        "second_plural": "temwakola",
+                        "third_plural": "tebaakola"
+                    }
+                },
+                "future": {
+                    "affirmative": {
+                        "first_singular": "nja kukola",
+                        "second_singular": "ojja kukola",
+                        "third_singular": "ajja kukola",
+                        "first_plural": "tujja kukola",
+                        "second_plural": "mujja kukola",
+                        "third_plural": "bajja kukola"
+                    },
+                    "negative": {
+                        "first_singular": "sijja kukola",
+                        "second_singular": "tojja kukola",
+                        "third_singular": "tajja kukola",
+                        "first_plural": "tetujja kukola",
+                        "second_plural": "temujja kukola",
+                        "third_plural": "tebajja kukola"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "id": "LUG054",
+        "word": "okugula",
+        "translations": [
+            "buy",
+            "to buy",
+            "purchase",
+            "to purchase"
+        ],
+        "difficulty": "Beginner",
+        "category": "Verbs",
+        "example": {
+            "sentence": "Ngula emicungwa ebiri.",
+            "translation": "I buy two oranges."
+        },
+        "grammar_type": {
+            "type": "verb",
+            "forms": {
+                "present": {
+                    "affirmative": {
+                        "first_singular": "ngula",
+                        "second_singular": "ogula",
+                        "third_singular": "agula",
+                        "first_plural": "tugula",
+                        "second_plural": "mugula",
+                        "third_plural": "bagula"
+                    },
+                    "negative": {
+                        "first_singular": "sigula",
+                        "second_singular": "togula",
+                        "third_singular": "tagula",
+                        "first_plural": "tetugula",
+                        "second_plural": "temugula",
+                        "third_plural": "tebagula"
+                    }
+                },
+                "past": {
+                    "affirmative": {
+                        "first_singular": "nnagula",
+                        "second_singular": "wagula",
+                        "third_singular": "yagula",
+                        "first_plural": "twagula",
+                        "second_plural": "mwagula",
+                        "third_plural": "baagula"
+                    },
+                    "negative": {
+                        "first_singular": "saagula",
+                        "second_singular": "tewagula",
+                        "third_singular": "teyagula",
+                        "first_plural": "tetwagula",
+                        "second_plural": "temwagula",
+                        "third_plural": "tebaagula"
+                    }
+                },
+                "future": {
+                    "affirmative": {
+                        "first_singular": "nja kugula",
+                        "second_singular": "ojja kugula",
+                        "third_singular": "ajja kugula",
+                        "first_plural": "tujja kugula",
+                        "second_plural": "mujja kugula",
+                        "third_plural": "bajja kugula"
+                    },
+                    "negative": {
+                        "first_singular": "sijja kugula",
+                        "second_singular": "tojja kugula",
+                        "third_singular": "tajja kugula",
+                        "first_plural": "tetujja kugula",
+                        "second_plural": "temujja kugula",
+                        "third_plural": "tebajja kugula"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "id": "LUG055",
+        "word": "okufumba",
+        "translations": [
+            "cook",
+            "to cook"
+        ],
+        "difficulty": "Beginner",
+        "category": "Verbs",
+        "example": {
+            "sentence": "Tufumba emmere awaka.",
+            "translation": "We cook food at home."
+        },
+        "grammar_type": {
+            "type": "verb",
+            "forms": {
+                "present": {
+                    "affirmative": {
+                        "first_singular": "nfumba",
+                        "second_singular": "ofumba",
+                        "third_singular": "afumba",
+                        "first_plural": "tufumba",
+                        "second_plural": "mufumba",
+                        "third_plural": "bafumba"
+                    },
+                    "negative": {
+                        "first_singular": "sifumba",
+                        "second_singular": "tofumba",
+                        "third_singular": "tafumba",
+                        "first_plural": "tetufumba",
+                        "second_plural": "temufumba",
+                        "third_plural": "tebafumba"
+                    }
+                },
+                "past": {
+                    "affirmative": {
+                        "first_singular": "nnafumba",
+                        "second_singular": "wafumba",
+                        "third_singular": "yafumba",
+                        "first_plural": "twafumba",
+                        "second_plural": "mwafumba",
+                        "third_plural": "baafumba"
+                    },
+                    "negative": {
+                        "first_singular": "saafumba",
+                        "second_singular": "tewafumba",
+                        "third_singular": "teyafumba",
+                        "first_plural": "tetwafumba",
+                        "second_plural": "temwafumba",
+                        "third_plural": "tebaafumba"
+                    }
+                },
+                "future": {
+                    "affirmative": {
+                        "first_singular": "nja kufumba",
+                        "second_singular": "ojja kufumba",
+                        "third_singular": "ajja kufumba",
+                        "first_plural": "tujja kufumba",
+                        "second_plural": "mujja kufumba",
+                        "third_plural": "bajja kufumba"
+                    },
+                    "negative": {
+                        "first_singular": "sijja kufumba",
+                        "second_singular": "tojja kufumba",
+                        "third_singular": "tajja kufumba",
+                        "first_plural": "tetujja kufumba",
+                        "second_plural": "temujja kufumba",
+                        "third_plural": "tebajja kufumba"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "id": "LUG056",
+        "word": "okutambula",
+        "translations": [
+            "walk",
+            "to walk",
+            "travel",
+            "to travel"
+        ],
+        "difficulty": "Intermediate",
+        "category": "Verbs",
+        "example": {
+            "sentence": "Omuyizi atambula n'omuganda we.",
+            "translation": "The student walks with their sibling."
+        },
+        "grammar_type": {
+            "type": "verb",
+            "forms": {
+                "present": {
+                    "affirmative": {
+                        "first_singular": "ntambula",
+                        "second_singular": "otambula",
+                        "third_singular": "atambula",
+                        "first_plural": "tutambula",
+                        "second_plural": "mutambula",
+                        "third_plural": "batambula"
+                    },
+                    "negative": {
+                        "first_singular": "sitambula",
+                        "second_singular": "totambula",
+                        "third_singular": "tatambula",
+                        "first_plural": "tetutambula",
+                        "second_plural": "temutambula",
+                        "third_plural": "tebatambula"
+                    }
+                },
+                "past": {
+                    "affirmative": {
+                        "first_singular": "nnatambula",
+                        "second_singular": "watambula",
+                        "third_singular": "yatambula",
+                        "first_plural": "twatambula",
+                        "second_plural": "mwatambula",
+                        "third_plural": "baatambula"
+                    },
+                    "negative": {
+                        "first_singular": "saatambula",
+                        "second_singular": "tewatambula",
+                        "third_singular": "teyatambula",
+                        "first_plural": "tetwatambula",
+                        "second_plural": "temwatambula",
+                        "third_plural": "tebaatambula"
+                    }
+                },
+                "future": {
+                    "affirmative": {
+                        "first_singular": "nja kutambula",
+                        "second_singular": "ojja kutambula",
+                        "third_singular": "ajja kutambula",
+                        "first_plural": "tujja kutambula",
+                        "second_plural": "mujja kutambula",
+                        "third_plural": "bajja kutambula"
+                    },
+                    "negative": {
+                        "first_singular": "sijja kutambula",
+                        "second_singular": "tojja kutambula",
+                        "third_singular": "tajja kutambula",
+                        "first_plural": "tetujja kutambula",
+                        "second_plural": "temujja kutambula",
+                        "third_plural": "tebajja kutambula"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "id": "LUG057",
+        "word": "okutunda",
+        "translations": [
+            "sell",
+            "to sell"
+        ],
+        "difficulty": "Intermediate",
+        "category": "Verbs",
+        "example": {
+            "sentence": "Batunda ebitabo mu kibuga.",
+            "translation": "They sell books in the city."
+        },
+        "grammar_type": {
+            "type": "verb",
+            "forms": {
+                "present": {
+                    "affirmative": {
+                        "first_singular": "ntunda",
+                        "second_singular": "otunda",
+                        "third_singular": "atunda",
+                        "first_plural": "tutunda",
+                        "second_plural": "mutunda",
+                        "third_plural": "batunda"
+                    },
+                    "negative": {
+                        "first_singular": "situnda",
+                        "second_singular": "totunda",
+                        "third_singular": "tatunda",
+                        "first_plural": "tetutunda",
+                        "second_plural": "temutunda",
+                        "third_plural": "tebatunda"
+                    }
+                },
+                "past": {
+                    "affirmative": {
+                        "first_singular": "nnatunda",
+                        "second_singular": "watunda",
+                        "third_singular": "yatunda",
+                        "first_plural": "twatunda",
+                        "second_plural": "mwatunda",
+                        "third_plural": "baatunda"
+                    },
+                    "negative": {
+                        "first_singular": "saatunda",
+                        "second_singular": "tewatunda",
+                        "third_singular": "teyatunda",
+                        "first_plural": "tetwatunda",
+                        "second_plural": "temwatunda",
+                        "third_plural": "tebaatunda"
+                    }
+                },
+                "future": {
+                    "affirmative": {
+                        "first_singular": "nja kutunda",
+                        "second_singular": "ojja kutunda",
+                        "third_singular": "ajja kutunda",
+                        "first_plural": "tujja kutunda",
+                        "second_plural": "mujja kutunda",
+                        "third_plural": "bajja kutunda"
+                    },
+                    "negative": {
+                        "first_singular": "sijja kutunda",
+                        "second_singular": "tojja kutunda",
+                        "third_singular": "tajja kutunda",
+                        "first_plural": "tetujja kutunda",
+                        "second_plural": "temujja kutunda",
+                        "third_plural": "tebajja kutunda"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "id": "LUG058",
+        "word": "okusaba",
+        "translations": [
+            "ask for",
+            "to ask for",
+            "request",
+            "to request",
+            "pray",
+            "to pray"
+        ],
+        "difficulty": "Intermediate",
+        "category": "Verbs",
+        "example": {
+            "sentence": "Nsaba amazzi.",
+            "translation": "I am asking for water."
+        },
+        "grammar_type": {
+            "type": "verb",
+            "forms": {
+                "present": {
+                    "affirmative": {
+                        "first_singular": "nsaba",
+                        "second_singular": "osaba",
+                        "third_singular": "asaba",
+                        "first_plural": "tusaba",
+                        "second_plural": "musaba",
+                        "third_plural": "basaba"
+                    },
+                    "negative": {
+                        "first_singular": "sisaba",
+                        "second_singular": "tosaba",
+                        "third_singular": "tasaba",
+                        "first_plural": "tetusaba",
+                        "second_plural": "temusaba",
+                        "third_plural": "tebasaba"
+                    }
+                },
+                "past": {
+                    "affirmative": {
+                        "first_singular": "nnasaba",
+                        "second_singular": "wasaba",
+                        "third_singular": "yasaba",
+                        "first_plural": "twasaba",
+                        "second_plural": "mwasaba",
+                        "third_plural": "baasaba"
+                    },
+                    "negative": {
+                        "first_singular": "saasaba",
+                        "second_singular": "tewasaba",
+                        "third_singular": "teyasaba",
+                        "first_plural": "tetwasaba",
+                        "second_plural": "temwasaba",
+                        "third_plural": "tebaasaba"
+                    }
+                },
+                "future": {
+                    "affirmative": {
+                        "first_singular": "nja kusaba",
+                        "second_singular": "ojja kusaba",
+                        "third_singular": "ajja kusaba",
+                        "first_plural": "tujja kusaba",
+                        "second_plural": "mujja kusaba",
+                        "third_plural": "bajja kusaba"
+                    },
+                    "negative": {
+                        "first_singular": "sijja kusaba",
+                        "second_singular": "tojja kusaba",
+                        "third_singular": "tajja kusaba",
+                        "first_plural": "tetujja kusaba",
+                        "second_plural": "temujja kusaba",
+                        "third_plural": "tebajja kusaba"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "id": "LUG059",
+        "word": "okuzannya",
+        "translations": [
+            "play",
+            "to play"
+        ],
+        "difficulty": "Intermediate",
+        "category": "Verbs",
+        "example": {
+            "sentence": "Abaana bazannya ebweru.",
+            "translation": "The children play outside."
+        },
+        "grammar_type": {
+            "type": "verb",
+            "forms": {
+                "present": {
+                    "affirmative": {
+                        "first_singular": "nzannya",
+                        "second_singular": "ozannya",
+                        "third_singular": "azannya",
+                        "first_plural": "tuzannya",
+                        "second_plural": "muzannya",
+                        "third_plural": "bazannya"
+                    },
+                    "negative": {
+                        "first_singular": "sizannya",
+                        "second_singular": "tozannya",
+                        "third_singular": "tazannya",
+                        "first_plural": "tetuzannya",
+                        "second_plural": "temuzannya",
+                        "third_plural": "tebazannya"
+                    }
+                },
+                "past": {
+                    "affirmative": {
+                        "first_singular": "nnazannya",
+                        "second_singular": "wazannya",
+                        "third_singular": "yazannya",
+                        "first_plural": "twazannya",
+                        "second_plural": "mwazannya",
+                        "third_plural": "baazannya"
+                    },
+                    "negative": {
+                        "first_singular": "saazannya",
+                        "second_singular": "tewazannya",
+                        "third_singular": "teyazannya",
+                        "first_plural": "tetwazannya",
+                        "second_plural": "temwazannya",
+                        "third_plural": "tebaazannya"
+                    }
+                },
+                "future": {
+                    "affirmative": {
+                        "first_singular": "nja kuzannya",
+                        "second_singular": "ojja kuzannya",
+                        "third_singular": "ajja kuzannya",
+                        "first_plural": "tujja kuzannya",
+                        "second_plural": "mujja kuzannya",
+                        "third_plural": "bajja kuzannya"
+                    },
+                    "negative": {
+                        "first_singular": "sijja kuzannya",
+                        "second_singular": "tojja kuzannya",
+                        "third_singular": "tajja kuzannya",
+                        "first_plural": "tetujja kuzannya",
+                        "second_plural": "temujja kuzannya",
+                        "third_plural": "tebajja kuzannya"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "id": "LUG060",
+        "word": "okuseka",
+        "translations": [
+            "laugh",
+            "to laugh"
+        ],
+        "difficulty": "Intermediate",
+        "category": "Verbs",
+        "example": {
+            "sentence": "Tuseka nnyo nga tuli wamu.",
+            "translation": "We laugh a lot when we are together."
+        },
+        "grammar_type": {
+            "type": "verb",
+            "forms": {
+                "present": {
+                    "affirmative": {
+                        "first_singular": "nseka",
+                        "second_singular": "oseka",
+                        "third_singular": "aseka",
+                        "first_plural": "tuseka",
+                        "second_plural": "museka",
+                        "third_plural": "baseka"
+                    },
+                    "negative": {
+                        "first_singular": "siseka",
+                        "second_singular": "toseka",
+                        "third_singular": "taseka",
+                        "first_plural": "tetuseka",
+                        "second_plural": "temuseka",
+                        "third_plural": "tebaseka"
+                    }
+                },
+                "past": {
+                    "affirmative": {
+                        "first_singular": "nnaseka",
+                        "second_singular": "waseka",
+                        "third_singular": "yaseka",
+                        "first_plural": "twaseka",
+                        "second_plural": "mwaseka",
+                        "third_plural": "baaseka"
+                    },
+                    "negative": {
+                        "first_singular": "saaseka",
+                        "second_singular": "tewaseka",
+                        "third_singular": "teyaseka",
+                        "first_plural": "tetwaseka",
+                        "second_plural": "temwaseka",
+                        "third_plural": "tebaaseka"
+                    }
+                },
+                "future": {
+                    "affirmative": {
+                        "first_singular": "nja kuseka",
+                        "second_singular": "ojja kuseka",
+                        "third_singular": "ajja kuseka",
+                        "first_plural": "tujja kuseka",
+                        "second_plural": "mujja kuseka",
+                        "third_plural": "bajja kuseka"
+                    },
+                    "negative": {
+                        "first_singular": "sijja kuseka",
+                        "second_singular": "tojja kuseka",
+                        "third_singular": "tajja kuseka",
+                        "first_plural": "tetujja kuseka",
+                        "second_plural": "temujja kuseka",
+                        "third_plural": "tebajja kuseka"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "id": "LUG061",
+        "word": "okukozesa",
+        "translations": [
+            "use",
+            "to use"
+        ],
+        "difficulty": "Advanced",
+        "category": "Verbs",
+        "example": {
+            "sentence": "Omusomesa akozesa kompyuta.",
+            "translation": "The teacher uses a computer."
+        },
+        "grammar_type": {
+            "type": "verb",
+            "forms": {
+                "present": {
+                    "affirmative": {
+                        "first_singular": "nkozesa",
+                        "second_singular": "okozesa",
+                        "third_singular": "akozesa",
+                        "first_plural": "tukozesa",
+                        "second_plural": "mukozesa",
+                        "third_plural": "bakozesa"
+                    },
+                    "negative": {
+                        "first_singular": "sikozesa",
+                        "second_singular": "tokozesa",
+                        "third_singular": "takozesa",
+                        "first_plural": "tetukozesa",
+                        "second_plural": "temukozesa",
+                        "third_plural": "tebakozesa"
+                    }
+                },
+                "past": {
+                    "affirmative": {
+                        "first_singular": "nnakozesa",
+                        "second_singular": "wakozesa",
+                        "third_singular": "yakozesa",
+                        "first_plural": "twakozesa",
+                        "second_plural": "mwakozesa",
+                        "third_plural": "baakozesa"
+                    },
+                    "negative": {
+                        "first_singular": "saakozesa",
+                        "second_singular": "tewakozesa",
+                        "third_singular": "teyakozesa",
+                        "first_plural": "tetwakozesa",
+                        "second_plural": "temwakozesa",
+                        "third_plural": "tebaakozesa"
+                    }
+                },
+                "future": {
+                    "affirmative": {
+                        "first_singular": "nja kukozesa",
+                        "second_singular": "ojja kukozesa",
+                        "third_singular": "ajja kukozesa",
+                        "first_plural": "tujja kukozesa",
+                        "second_plural": "mujja kukozesa",
+                        "third_plural": "bajja kukozesa"
+                    },
+                    "negative": {
+                        "first_singular": "sijja kukozesa",
+                        "second_singular": "tojja kukozesa",
+                        "third_singular": "tajja kukozesa",
+                        "first_plural": "tetujja kukozesa",
+                        "second_plural": "temujja kukozesa",
+                        "third_plural": "tebajja kukozesa"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "id": "LUG062",
+        "word": "okutandika",
+        "translations": [
+            "start",
+            "to start",
+            "begin",
+            "to begin"
+        ],
+        "difficulty": "Advanced",
+        "category": "Verbs",
+        "example": {
+            "sentence": "Tutandika okusoma ku makya.",
+            "translation": "We start studying in the morning."
+        },
+        "grammar_type": {
+            "type": "verb",
+            "forms": {
+                "present": {
+                    "affirmative": {
+                        "first_singular": "ntandika",
+                        "second_singular": "otandika",
+                        "third_singular": "atandika",
+                        "first_plural": "tutandika",
+                        "second_plural": "mutandika",
+                        "third_plural": "batandika"
+                    },
+                    "negative": {
+                        "first_singular": "sitandika",
+                        "second_singular": "totandika",
+                        "third_singular": "tatandika",
+                        "first_plural": "tetutandika",
+                        "second_plural": "temutandika",
+                        "third_plural": "tebatandika"
+                    }
+                },
+                "past": {
+                    "affirmative": {
+                        "first_singular": "nnatandika",
+                        "second_singular": "watandika",
+                        "third_singular": "yatandika",
+                        "first_plural": "twatandika",
+                        "second_plural": "mwatandika",
+                        "third_plural": "baatandika"
+                    },
+                    "negative": {
+                        "first_singular": "saatandika",
+                        "second_singular": "tewatandika",
+                        "third_singular": "teyatandika",
+                        "first_plural": "tetwatandika",
+                        "second_plural": "temwatandika",
+                        "third_plural": "tebaatandika"
+                    }
+                },
+                "future": {
+                    "affirmative": {
+                        "first_singular": "nja kutandika",
+                        "second_singular": "ojja kutandika",
+                        "third_singular": "ajja kutandika",
+                        "first_plural": "tujja kutandika",
+                        "second_plural": "mujja kutandika",
+                        "third_plural": "bajja kutandika"
+                    },
+                    "negative": {
+                        "first_singular": "sijja kutandika",
+                        "second_singular": "tojja kutandika",
+                        "third_singular": "tajja kutandika",
+                        "first_plural": "tetujja kutandika",
+                        "second_plural": "temujja kutandika",
+                        "third_plural": "tebajja kutandika"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "id": "LUG063",
+        "word": "okutegeera",
+        "translations": [
+            "understand",
+            "to understand"
+        ],
+        "difficulty": "Advanced",
+        "category": "Verbs",
+        "example": {
+            "sentence": "Ntegeera Oluganda katono.",
+            "translation": "I understand a little Luganda."
+        },
+        "grammar_type": {
+            "type": "verb",
+            "forms": {
+                "present": {
+                    "affirmative": {
+                        "first_singular": "ntegeera",
+                        "second_singular": "otegeera",
+                        "third_singular": "ategeera",
+                        "first_plural": "tutegeera",
+                        "second_plural": "mutegeera",
+                        "third_plural": "bategeera"
+                    },
+                    "negative": {
+                        "first_singular": "sitegeera",
+                        "second_singular": "totegeera",
+                        "third_singular": "tategeera",
+                        "first_plural": "tetutegeera",
+                        "second_plural": "temutegeera",
+                        "third_plural": "tebategeera"
+                    }
+                },
+                "past": {
+                    "affirmative": {
+                        "first_singular": "nnategeera",
+                        "second_singular": "wategeera",
+                        "third_singular": "yategeera",
+                        "first_plural": "twategeera",
+                        "second_plural": "mwategeera",
+                        "third_plural": "baategeera"
+                    },
+                    "negative": {
+                        "first_singular": "saategeera",
+                        "second_singular": "tewategeera",
+                        "third_singular": "teyategeera",
+                        "first_plural": "tetwategeera",
+                        "second_plural": "temwategeera",
+                        "third_plural": "tebaategeera"
+                    }
+                },
+                "future": {
+                    "affirmative": {
+                        "first_singular": "nja kutegeera",
+                        "second_singular": "ojja kutegeera",
+                        "third_singular": "ajja kutegeera",
+                        "first_plural": "tujja kutegeera",
+                        "second_plural": "mujja kutegeera",
+                        "third_plural": "bajja kutegeera"
+                    },
+                    "negative": {
+                        "first_singular": "sijja kutegeera",
+                        "second_singular": "tojja kutegeera",
+                        "third_singular": "tajja kutegeera",
+                        "first_plural": "tetujja kutegeera",
+                        "second_plural": "temujja kutegeera",
+                        "third_plural": "tebajja kutegeera"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "id": "LUG064",
+        "word": "okunoonya",
+        "translations": [
+            "look for",
+            "to look for",
+            "search for",
+            "to search for",
+            "seek",
+            "to seek"
+        ],
+        "difficulty": "Advanced",
+        "category": "Verbs",
+        "example": {
+            "sentence": "Banoonya omulyango ogwokubiri.",
+            "translation": "They are looking for the second door."
+        },
+        "grammar_type": {
+            "type": "verb",
+            "forms": {
+                "present": {
+                    "affirmative": {
+                        "first_singular": "nnoonya",
+                        "second_singular": "onoonya",
+                        "third_singular": "anoonya",
+                        "first_plural": "tunoonya",
+                        "second_plural": "munoonya",
+                        "third_plural": "banoonya"
+                    },
+                    "negative": {
+                        "first_singular": "sinoonya",
+                        "second_singular": "tonoonya",
+                        "third_singular": "tanoonya",
+                        "first_plural": "tetunoonya",
+                        "second_plural": "temunoonya",
+                        "third_plural": "tebanoonya"
+                    }
+                },
+                "past": {
+                    "affirmative": {
+                        "first_singular": "nnanoonya",
+                        "second_singular": "wanoonya",
+                        "third_singular": "yanoonya",
+                        "first_plural": "twanoonya",
+                        "second_plural": "mwanoonya",
+                        "third_plural": "baanoonya"
+                    },
+                    "negative": {
+                        "first_singular": "saanoonya",
+                        "second_singular": "tewanoonya",
+                        "third_singular": "teyanoonya",
+                        "first_plural": "tetwanoonya",
+                        "second_plural": "temwanoonya",
+                        "third_plural": "tebaanoonya"
+                    }
+                },
+                "future": {
+                    "affirmative": {
+                        "first_singular": "nja kunoonya",
+                        "second_singular": "ojja kunoonya",
+                        "third_singular": "ajja kunoonya",
+                        "first_plural": "tujja kunoonya",
+                        "second_plural": "mujja kunoonya",
+                        "third_plural": "bajja kunoonya"
+                    },
+                    "negative": {
+                        "first_singular": "sijja kunoonya",
+                        "second_singular": "tojja kunoonya",
+                        "third_singular": "tajja kunoonya",
+                        "first_plural": "tetujja kunoonya",
+                        "second_plural": "temujja kunoonya",
+                        "third_plural": "tebajja kunoonya"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "id": "LUG065",
+        "word": "okutereka",
+        "translations": [
+            "save",
+            "to save",
+            "store",
+            "to store",
+            "put away",
+            "to put away"
+        ],
+        "difficulty": "Advanced",
+        "category": "Verbs",
+        "example": {
+            "sentence": "Ntereka ssente buli mwezi.",
+            "translation": "I save money every month."
+        },
+        "grammar_type": {
+            "type": "verb",
+            "forms": {
+                "present": {
+                    "affirmative": {
+                        "first_singular": "ntereka",
+                        "second_singular": "otereka",
+                        "third_singular": "atereka",
+                        "first_plural": "tutereka",
+                        "second_plural": "mutereka",
+                        "third_plural": "batereka"
+                    },
+                    "negative": {
+                        "first_singular": "sitereka",
+                        "second_singular": "totereka",
+                        "third_singular": "tatereka",
+                        "first_plural": "tetutereka",
+                        "second_plural": "temutereka",
+                        "third_plural": "tebatereka"
+                    }
+                },
+                "past": {
+                    "affirmative": {
+                        "first_singular": "nnatereka",
+                        "second_singular": "watereka",
+                        "third_singular": "yatereka",
+                        "first_plural": "twatereka",
+                        "second_plural": "mwatereka",
+                        "third_plural": "baatereka"
+                    },
+                    "negative": {
+                        "first_singular": "saatereka",
+                        "second_singular": "tewatereka",
+                        "third_singular": "teyatereka",
+                        "first_plural": "tetwatereka",
+                        "second_plural": "temwatereka",
+                        "third_plural": "tebaatereka"
+                    }
+                },
+                "future": {
+                    "affirmative": {
+                        "first_singular": "nja kutereka",
+                        "second_singular": "ojja kutereka",
+                        "third_singular": "ajja kutereka",
+                        "first_plural": "tujja kutereka",
+                        "second_plural": "mujja kutereka",
+                        "third_plural": "bajja kutereka"
+                    },
+                    "negative": {
+                        "first_singular": "sijja kutereka",
+                        "second_singular": "tojja kutereka",
+                        "third_singular": "tajja kutereka",
+                        "first_plural": "tetujja kutereka",
+                        "second_plural": "temujja kutereka",
+                        "third_plural": "tebajja kutereka"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "id": "LUG066",
+        "word": "mulungi",
+        "translations": [
+            "good",
+            "beautiful",
+            "nice"
+        ],
+        "difficulty": "Beginner",
+        "category": "Adjectives",
+        "example": {
+            "sentence": "Omuyizi ono mulungi.",
+            "translation": "This student is good."
+        },
+        "grammar_type": {
+            "type": "adjective",
+            "forms": {
+                "singular": "mulungi",
+                "plural": "balungi"
+            },
+            "noun_classes": [
+                1,
+                2
+            ],
+            "stem": "-lungi"
+        }
+    },
+    {
+        "id": "LUG067",
+        "word": "mubi",
+        "translations": [
+            "bad",
+            "ugly"
+        ],
+        "difficulty": "Beginner",
+        "category": "Adjectives",
+        "example": {
+            "sentence": "Omuntu oyo mubi.",
+            "translation": "That person is bad."
+        },
+        "grammar_type": {
+            "type": "adjective",
+            "forms": {
+                "singular": "mubi",
+                "plural": "babi"
+            },
+            "noun_classes": [
+                1,
+                2
+            ],
+            "stem": "-bi"
+        }
+    },
+    {
+        "id": "LUG068",
+        "word": "munene",
+        "translations": [
+            "big",
+            "large"
+        ],
+        "difficulty": "Beginner",
+        "category": "Adjectives",
+        "example": {
+            "sentence": "Omusajja munene.",
+            "translation": "The man is big."
+        },
+        "grammar_type": {
+            "type": "adjective",
+            "forms": {
+                "singular": "munene",
+                "plural": "banene"
+            },
+            "noun_classes": [
+                1,
+                2
+            ],
+            "stem": "-nene"
+        }
+    },
+    {
+        "id": "LUG069",
+        "word": "muto",
+        "translations": [
+            "young",
+            "small"
+        ],
+        "difficulty": "Intermediate",
+        "category": "Adjectives",
+        "example": {
+            "sentence": "Omwana akyali muto.",
+            "translation": "The child is still young."
+        },
+        "grammar_type": {
+            "type": "adjective",
+            "forms": {
+                "singular": "muto",
+                "plural": "bato"
+            },
+            "noun_classes": [
+                1,
+                2
+            ],
+            "stem": "-to"
+        }
+    },
+    {
+        "id": "LUG070",
+        "word": "muwanvu",
+        "translations": [
+            "tall",
+            "long"
+        ],
+        "difficulty": "Intermediate",
+        "category": "Adjectives",
+        "example": {
+            "sentence": "Omulenzi muwanvu.",
+            "translation": "The boy is tall."
+        },
+        "grammar_type": {
+            "type": "adjective",
+            "forms": {
+                "singular": "muwanvu",
+                "plural": "bawanvu"
+            },
+            "noun_classes": [
+                1,
+                2
+            ],
+            "stem": "-wanvu"
+        }
+    },
+    {
+        "id": "LUG071",
+        "word": "mupya",
+        "translations": [
+            "new"
+        ],
+        "difficulty": "Intermediate",
+        "category": "Adjectives",
+        "example": {
+            "sentence": "Tulina omusomesa omupya.",
+            "translation": "We have a new teacher."
+        },
+        "grammar_type": {
+            "type": "adjective",
+            "forms": {
+                "singular": "mupya",
+                "plural": "bapya"
+            },
+            "noun_classes": [
+                1,
+                2
+            ],
+            "stem": "-pya"
+        }
+    },
+    {
+        "id": "LUG072",
+        "word": "mugezi",
+        "translations": [
+            "clever",
+            "smart",
+            "intelligent"
+        ],
+        "difficulty": "Advanced",
+        "category": "Adjectives",
+        "example": {
+            "sentence": "Omuwala oyo mugezi nnyo.",
+            "translation": "That girl is very clever."
+        },
+        "grammar_type": {
+            "type": "adjective",
+            "forms": {
+                "singular": "mugezi",
+                "plural": "bagezi"
+            },
+            "noun_classes": [
+                1,
+                2
+            ],
+            "stem": "-gezi"
+        }
+    },
+    {
+        "id": "LUG073",
+        "word": "mumpi",
+        "translations": [
+            "short"
+        ],
+        "difficulty": "Advanced",
+        "category": "Adjectives",
+        "example": {
+            "sentence": "Omusajja oyo mumpi.",
+            "translation": "That man is short."
+        },
+        "grammar_type": {
+            "type": "adjective",
+            "forms": {
+                "singular": "mumpi",
+                "plural": "bampi"
+            },
+            "noun_classes": [
+                1,
+                2
+            ],
+            "stem": "-mpi"
+        }
+    },
+    {
+        "id": "LUG074",
+        "word": "mugagga",
+        "translations": [
+            "rich",
+            "wealthy"
+        ],
+        "difficulty": "Advanced",
+        "category": "Adjectives",
+        "example": {
+            "sentence": "Omusuubuzi oyo mugagga.",
+            "translation": "That merchant is wealthy."
+        },
+        "grammar_type": {
+            "type": "adjective",
+            "forms": {
+                "singular": "mugagga",
+                "plural": "bagagga"
+            },
+            "noun_classes": [
+                1,
+                2
+            ],
+            "stem": "-gagga"
+        }
+    },
+    {
+        "id": "LUG075",
+        "word": "munafu",
+        "translations": [
+            "weak",
+            "lazy"
+        ],
+        "difficulty": "Advanced",
+        "category": "Adjectives",
+        "example": {
+            "sentence": "Omulwadde akyali munafu.",
+            "translation": "The patient is still weak."
+        },
+        "grammar_type": {
+            "type": "adjective",
+            "forms": {
+                "singular": "munafu",
+                "plural": "banafu"
+            },
+            "noun_classes": [
+                1,
+                2
+            ],
+            "stem": "-nafu"
+        }
+    }
+]

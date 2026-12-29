@@ -1,7 +1,7 @@
 import json
-def load_vocabulary():
+def load_vocabulary(filepath="data/luganda/vocabulary.json"):
     try:
-        with open("data/luganda/vocabulary.json", "r", encoding="utf-8") as file:
+        with open(filepath, "r", encoding="utf-8") as file:
             vocabulary = json.load(file)
         return vocabulary
     except FileNotFoundError:
@@ -11,8 +11,8 @@ def load_vocabulary():
         print("Invalid JSON formatting.")
         raise
 
-def save_vocabulary(vocabulary):
-    with open("data/luganda/vocabulary.json", "w", encoding="utf-8") as file:
+def save_vocabulary(vocabulary, filepath="data/luganda/vocabulary.json"):
+    with open(filepath, "w", encoding="utf-8") as file:
         json.dump(vocabulary, file, indent=4, ensure_ascii=False)
 
 def add_vocabulary(entry):
@@ -69,14 +69,13 @@ def add_vocabulary_batch(entries):
     
 if __name__ == "__main__":
     words = load_vocabulary()
-    #print(len(words))
-    #print(words[1]["word"])
+    
+    new_entries = load_vocabulary("data/luganda/new_vocabulary.json")
 
-    #print(add_vocabulary(words[0]))
-    #print(len(load_vocabulary()))
+    added = add_vocabulary_batch(new_entries)
 
-    ##for entry in words:
-    ##    print(f"{entry['word']}: {', '.join(entry['translations'])}")
+    print(f"Successfully added {added} vocabulary entries.")
+    print(f"Total vocabulary: {len(load_vocabulary())}")
 
     newentry = {
         "id": "LUG005",
@@ -99,6 +98,4 @@ if __name__ == "__main__":
     }
     
     
-    print(add_vocabulary(newentry))
-    print(len(load_vocabulary()))
-    
+ 
