@@ -1,14 +1,32 @@
 import random
-def filter_vocabulary(vocabulary, difficulty):
-    return [entry for entry in vocabulary if entry["difficulty"] == difficulty]
+def filter_vocabulary(vocabulary, difficulty,topic="Vocabulary"):
+    topic_map = {
+        "Noun Classes": "noun",
+        "Verb Conjugation": "verb",
+        "Adjectives": "adjective"
+    }
+    if topic != "Vocabulary" and topic not in topic_map:
+        return []
+    
+    grammar_type = topic_map.get(topic)
+    return [entry for entry in vocabulary if entry["difficulty"] == difficulty 
+            and(grammar_type is None 
+            or entry["grammar_type"]["type"] == grammar_type)
+            ]
 
 def generate_questions(vocabulary, question_count):
     return random.sample(vocabulary, min(question_count, len(vocabulary)))
 
 def generate_mcq(entry, vocabulary):
     correct_answer = entry["translations"][0]
-    incorrect_answers = [item["translations"][0] for item in vocabulary if item["id"] != entry["id"]]
-    distractors = random.sample(incorrect_answers, min(3, len(incorrect_answers)))
+
+    incorrect_answers = {
+        item["translations"][0]
+        for item in vocabulary 
+        if item["translations"][0] not in entry["translations"]
+        }
+    
+    distractors = random.sample(list(incorrect_answers), min(3, len(incorrect_answers)))
     distractors.append(correct_answer)
     random.shuffle(distractors)
     return {"question": f"What does {entry['word']} mean?","choices": distractors,"correct_answer": correct_answer}
